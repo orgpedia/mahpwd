@@ -35,13 +35,13 @@ max_pages: 25
 # on (its words agree with Tesseract's under 0.6, or a block cut off), the newest GRs first, chosen by mahdept ocr
 # pick into flow/build_doc_/conf/overrides/; a page chosen is never taken back. 0: none (orgpedia/doc specs/mahgrs.md
 # §W16)
-cloud_vision_budget: 0
+cloud_vision_budget: 1.0
 
 # the pages read whole by OCR: indic (IndicOCR, its words on Tesseract's boxes; Cloud Vision on the budget above) or
 # gcv (Cloud Vision, every page: the departments read by it before IndicOCR, Finance, Public Works and Parliamentary
 # Affairs, so their pages paid for are not read again; orgpedia/doc specs/mahgrs.md §W16); none: no OCR, for a run on
 # the text PDFs alone (make list_text_all; §W17)
-ocr: gcv
+ocr: indic
 
 # GRs set aside: their own kind of document (Finance's: lottery results), left out of every report and of the lists
 # (they stay in the flow). A GR whose subject or portal title matches a rule's pattern is set aside, with the rule's
