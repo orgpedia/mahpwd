@@ -8,38 +8,42 @@
     "sha1": "JUKU25OFQOQVR2BSFHCXOCR6X4PXYZZ2"
   },
   "state": {
-    "last_revision": 35,
+    "last_revision": 50,
     "edits_file": "201507091725183518.pdf.edits.yml",
     "edits_hash": "",
-    "steps": {
-      "text": {
-        "status": "failed",
-        "reason": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/mukund/orgpedia/mahnew/mahpwd/flow/build_doc_/input/pdfs/2015-06/201507091725183518.pdf'",
-        "at": "2026-12-08T07:17:07.183400+00:00"
-      },
-      "page_ocr": {
-        "status": "failed",
-        "reason": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/mukund/orgpedia/mahnew/mahpwd/flow/build_doc_/input/pdfs/2015-06/201507091725183518.pdf'",
-        "at": "2026-12-08T07:17:21.658161+00:00"
-      }
+    "steps": {},
+    "steps_seen": {
+      "import": "59d06f1e64fc2087d0b8245f30d2d6133146483b2cb4120824565c97cb9e6f4a 59d06f1e64fc2087d0b8245f30d2d6133146483b2cb4120824565c97cb9e6f4a 1",
+      "text": "d68eb3fbb2011f56 3a3ccee9014349e5 1",
+      "text_kind": "47c7b0a5f37b82cc d1dc1d32829828a8 1",
+      "page_ocr": "d6052d4445e6306f 79ba88efb0eae9cf 1",
+      "ocr_doubt": "1363f536f4adbb08 31ebe9c6287ad1cb 1",
+      "budget_ocr": "f964a446bf0a0c04 b3cca1b2379a85be 1",
+      "gcv_page": "14775ea2d6f3e545 58bd9f67cf75f496 1",
+      "words": "ca4215e31aecac0f d6722a33147827bb 1",
+      "text_check": "e2451f6f8a69c22a b739694945c5e966 1",
+      "shapes": "44777bcfdce534fb c80592bb13d00050 1",
+      "lines": "0ce220ef989ab75a c9922b33dcaa6321 1",
+      "layout": "06a506ca71e7db99 a188d62a0bf80efd 1",
+      "tables": "34f29b8912eb542e 9ae058630acdb4a0 1",
+      "table_check": "50905870196e16d1 34553aec989b78b0 1",
+      "split": "ca29421d6aa5d19d f6baf496cd29aba7 1",
+      "roles": "5186c5e96e9bfb1d 7c374254b79b9ed4 1",
+      "lists": "1c2fc0c58b1750e5 9b86180011f33e1c 1",
+      "role_check": "227ba51a836ae3f8 32cde1771f0ffcb3 1",
+      "block_check": "e02d024b7fe24675 32cde1771f0ffcb3 1",
+      "values": "cdb5dc80ace8bc70 04d990115ab8cb71 1",
+      "issues_report": "6f62215dc09c094b - 1",
+      "repeats_report": "09ff08b4f2a16b92 - 1",
+      "tables_report": "7d6634e6d4c88d14 - 1"
     }
   },
-  "status": "failed",
+  "status": "done",
   "issues": {
-    "total": 5,
+    "total": 2,
     "by_code": {
-      "core:table_review": {
-        "severity": "info",
-        "count": 1,
-        "step": "block_check"
-      },
       "core:text_broken_reph": {
         "severity": "warning",
-        "count": 2,
-        "step": "text"
-      },
-      "core:text_by_ocr": {
-        "severity": "info",
         "count": 2,
         "step": "text"
       }
@@ -78,7 +82,7 @@
     },
     "split": {
       "task": "section_splitter",
-      "version": "1",
+      "version": "2",
       "config_hash": "74c13122b03cd09f"
     },
     "roles": {
@@ -124,7 +128,7 @@
     "budget_ocr": {
       "task": "budget_tagger",
       "version": "1",
-      "config_hash": "028bbea20ea4c5bb"
+      "config_hash": "3feeda465e823c2e"
     },
     "words": {
       "task": "pick",
@@ -135,19 +139,22 @@
       "task": "pdf_shapes",
       "version": "1",
       "config_hash": "36998248cd95227f"
+    },
+    "gcv_page": {
+      "task": "page_ocr",
+      "version": "1",
+      "config_hash": "e4e534f5976d2e9a"
     }
   },
   "output": {
     "path": "../../export/build_doc_/201507091725183518.pdf.govdoc.json.zst",
-    "sha256": "d3ccbfc201ba2e2fb0cdbd120fd712229d75e02455e0a728eede6aa59d3e3bd9",
-    "size": 19091,
-    "revision": 33
+    "sha256": "815d211466773a53acf8ade8952fce58daa11d7a9dd2c99fc8b8acc615199b2d",
+    "sha1": "NXGVCYG7QHAZGOX5ZEEL52UZP6XDX7TD",
+    "size": 22776,
+    "revision": 50
   },
   "pages": 2,
   "image_pages": 2,
   "fingerprint_applies": "4f093582ffd9ba6a",
-  "problem": {
-    "step": "text",
-    "reason": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/mukund/orgpedia/mahnew/mahpwd/flow/build_doc_/input/pdfs/2015-06/201507091725183518.pdf'"
-  }
+  "fingerprint": "72e38bb3c655e5fe"
 }
