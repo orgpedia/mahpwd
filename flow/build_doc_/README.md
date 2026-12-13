@@ -3,29 +3,29 @@
 <!-- issues -->
 ## Issues
 
-Over 5,741 files (written by `docflow export`).
+Over 5,791 files (written by `docflow export`).
 
 | Step | Issue | Severity | Files | Share | Count |
 |---|---|---|--:|--:|--:|
-| text | `unipdf:unconverted_char` | warning | 1 | 0.0% | 1,372 |
-| text | `core:text_left` | info | 339 | 5.9% | 1,221 |
-| text | `core:text_by_ocr` | info | 227 | 4.0% | 570 |
-| text | `core:text_broken_reph` | warning | 113 | 2.0% | 347 |
-| text | `unipdf:no_converter` | warning | 53 | 0.9% | 66 |
-| text_check | `core:text_suspect` | info | 271 | 4.7% | 382 |
-| text_check | `core:text_suspect` | warning | 84 | 1.5% | 134 |
-| table_check | `core:cell_spill` | warning | 102 | 1.8% | 931 |
-| table_check | `core:table_column_empty` | info | 191 | 3.3% | 926 |
-| table_check | `core:table_total` | warning | 102 | 1.8% | 340 |
-| table_check | `core:table_rows_missing` | warning | 150 | 2.6% | 228 |
-| role_check | `core:role_missing` | warning | 561 | 9.8% | 1,006 |
-| role_check | `core:section_inferred` | info | 519 | 9.0% | 669 |
-| role_check | `core:running_header` | warning | 160 | 2.8% | 264 |
+| text | `unipdf:unconverted_char` | warning | 3 | 0.1% | 338,741 |
+| text | `core:text_left` | info | 342 | 5.9% | 1,231 |
+| text | `core:text_by_ocr` | info | 227 | 3.9% | 570 |
+| text | `core:text_broken_reph` | warning | 116 | 2.0% | 356 |
+| text | `unipdf:no_converter` | warning | 55 | 0.9% | 70 |
+| text_check | `core:text_suspect` | warning | 91 | 1.6% | 807 |
+| text_check | `core:text_suspect` | info | 289 | 5.0% | 462 |
+| table_check | `core:cell_spill` | warning | 115 | 2.0% | 7,281 |
+| table_check | `core:table_column_empty` | info | 196 | 3.4% | 1,029 |
+| table_check | `core:table_rows_missing` | warning | 177 | 3.1% | 343 |
+| table_check | `core:table_total` | warning | 104 | 1.8% | 343 |
+| role_check | `core:role_missing` | warning | 563 | 9.7% | 1,016 |
+| role_check | `core:section_inferred` | info | 530 | 9.2% | 682 |
+| role_check | `core:running_header` | warning | 161 | 2.8% | 334 |
 | role_check | `core:marker_sequence` | warning | 106 | 1.8% | 116 |
-| role_check | `core:date_order` | warning | 66 | 1.1% | 66 |
+| role_check | `core:date_order` | warning | 67 | 1.2% | 67 |
 | role_check | `core:section_missing` | warning | 53 | 0.9% | 54 |
 | role_check | `core:value_missing` | warning | 33 | 0.6% | 33 |
-| block_check | `core:block_unfinished` | info | 655 | 11.4% | 2,601 |
-| block_check | `core:table_review` | info | 760 | 13.2% | 1,349 |
-| block_check | `core:lines_run_together` | info | 185 | 3.2% | 191 |
+| block_check | `core:block_unfinished` | info | 673 | 11.6% | 2,776 |
+| block_check | `core:table_review` | info | 775 | 13.4% | 1,449 |
+| block_check | `core:lines_run_together` | info | 189 | 3.3% | 195 |
 <!-- /issues -->
